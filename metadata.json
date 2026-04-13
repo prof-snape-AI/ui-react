@@ -1,0 +1,5 @@
+{
+  "name": "Credit Decision System",
+  "description": "An institutional-grade credit decision engine for automated and manual loan approvals, featuring real-time monitoring, simulation sandbox, and rule management.",
+  "requestFramePermissions": []
+}
